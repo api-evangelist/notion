@@ -72,7 +72,7 @@ Notion is an all-in-one workspace that combines notes, tasks, wikis, and databas
 
 Everything profiled for Notion is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/notion/](https://apis.io/providers/notion/)** — or go straight to one of the APIs or properties below.
 
-### APIs (6)
+### APIs (23)
 
 - [Notion Blocks API](https://apis.io/apis/notion/notion-blocks-api/) — Blocks are the fundamental units of content in Notion. Every page is composed of blocks, which can be paragraphs, headings, images, tables, lists, and many…
 - [Notion Comments API](https://apis.io/apis/notion/notion-comments-api/) — Comments allow integrations to read and create comments on pages and blocks within Notion. Comments support rich text content and are associated with…
@@ -80,6 +80,23 @@ Everything profiled for Notion is published on APIs.io rather than in this repos
 - [Notion Pages API](https://apis.io/apis/notion/notion-pages-api/) — Pages represent documents in Notion workspaces. They can exist as standalone pages or as entries within a database. Pages contain properties (metadata) and…
 - [Notion Search API](https://apis.io/apis/notion/notion-search-api/) — Search allows querying across all pages and databases that the integration has access to. Results can be filtered by object type and sorted by relevance or…
 - [Notion Users API](https://apis.io/apis/notion/notion-users-api/) — Users represent people or bots in a Notion workspace. Person users are human members of the workspace, while bot users represent API integrations. Use these…
+- [Notion Agent Skills API](https://apis.io/apis/notion/notion-agent-skills-api/) — Skill and plugin directory endpoints
+- [Notion Agents API](https://apis.io/apis/notion/notion-agents-api/) — Agent endpoints
+- [Notion Async tasks API](https://apis.io/apis/notion/notion-async-tasks-api/) — Async task endpoints
+- [Notion Comment webhooks API](https://apis.io/apis/notion/notion-comment-webhooks-api/) — The Comment webhooks API from Notion, for comment webhooks.
+- [Notion Custom block definitions API](https://apis.io/apis/notion/notion-custom-block-definitions-api/) — Custom block definition endpoints
+- [Notion Custom emojis API](https://apis.io/apis/notion/notion-custom-emojis-api/) — Custom emoji endpoints
+- [Notion Data source webhooks API](https://apis.io/apis/notion/notion-data-source-webhooks-api/) — The Data source webhooks API from Notion, for data source webhooks.
+- [Notion Data sources API](https://apis.io/apis/notion/notion-data-sources-api/) — Data source endpoints
+- [Notion Database webhooks API](https://apis.io/apis/notion/notion-database-webhooks-api/) — The Database webhooks API from Notion, for database webhooks.
+- [Notion File upload webhooks API](https://apis.io/apis/notion/notion-file-upload-webhooks-api/) — The File upload webhooks API from Notion, for file upload webhooks.
+- [Notion File uploads API](https://apis.io/apis/notion/notion-file-uploads-api/) — File upload endpoints
+- [Notion Meeting notes API](https://apis.io/apis/notion/notion-meeting-notes-api/) — Meeting notes endpoints
+- [Notion OAuth API](https://apis.io/apis/notion/notion-oauth-api/) — OAuth endpoints (basic authentication)
+- [Notion Page webhooks API](https://apis.io/apis/notion/notion-page-webhooks-api/) — The Page webhooks API from Notion, for page webhooks.
+- [Notion Sessions API](https://apis.io/apis/notion/notion-sessions-api/) — Session endpoints
+- [Notion View webhooks API](https://apis.io/apis/notion/notion-view-webhooks-api/) — The View webhooks API from Notion, for view webhooks.
+- [Notion Views API](https://apis.io/apis/notion/notion-views-api/) — View endpoints
 
 ### Published properties
 
@@ -101,10 +118,11 @@ Multi-step workflows that chain operations into a business task.
 - [Notion Search for a Page and Comment on It](https://apis.io/arazzos/notion/notion-search-page-comment-workflow/)
 - [Notion Resolve a Workspace User Directory](https://apis.io/arazzos/notion/notion-user-directory-resolve-workflow/)
 
-#### AsyncAPI (1)
+#### AsyncAPI (2)
 
 Event-driven and webhook contracts.
 
+- [Notion Webhooks](https://apis.io/asyncapis/notion/notion-webhooks/)
 - [Notion Webhooks](https://apis.io/asyncapis/notion/notion-webhooks-asyncapi/)
 
 #### Event channels (1)
@@ -112,12 +130,6 @@ Event-driven and webhook contracts.
 Individual events and webhooks the provider emits.
 
 - [webhook](https://apis.io/channels/notion/webhook/)
-
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/notion/](https://apis.io/graphqls/notion/notion-graphql/)
 
 #### MCP servers (1)
 
@@ -181,18 +193,25 @@ Postman and Open Collection request collections.
 - [Notion Blocks Users API](https://apis.io/collections/notion/open-notion-users-api/)
 - [Notion API](https://apis.io/collections/notion/postman-notion/)
 
-#### Overlays (1)
+#### Overlays (7)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
+- [Notion Blocks Api Phrasing Overlay](https://apis.io/overlays/notion/notion-blocks-api-phrasing-overlay/)
+- [Notion Comments Api Phrasing Overlay](https://apis.io/overlays/notion/notion-comments-api-phrasing-overlay/)
+- [Notion Databases Api Phrasing Overlay](https://apis.io/overlays/notion/notion-databases-api-phrasing-overlay/)
 - [Notion Openapi Overlay](https://apis.io/overlays/notion/notion-openapi-overlay/)
+- [Notion Pages Api Phrasing Overlay](https://apis.io/overlays/notion/notion-pages-api-phrasing-overlay/)
+- [Notion Search Api Phrasing Overlay](https://apis.io/overlays/notion/notion-search-api-phrasing-overlay/)
+- [Notion Users Api Phrasing Overlay](https://apis.io/overlays/notion/notion-users-api-phrasing-overlay/)
 
-#### Governance rules (2)
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [Notion — asyncapi rules](https://apis.io/rules/notion/notion-asyncapi-spectral-rules/)
 - [Notion — jsonschema rules](https://apis.io/rules/notion/notion-jsonschema-spectral-rules/)
+- [Notion API Rules](https://apis.io/rules/notion/notion-rules/)
 
 #### Security (4)
 
@@ -203,11 +222,12 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Notion Trust Center](https://apis.io/security/notion/notion-trust-center/)
 - [Notion Vulnerability Disclosure](https://apis.io/security/notion/notion-vulnerability-disclosure/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Notion Plans Pricing](https://apis.io/plans/notion/notion-plans-pricing/)
+- [Notion Price Estimates](https://apis.io/plans/notion/notion-price-estimates/)
 
 #### Rate limits (1)
 
@@ -228,29 +248,31 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.notion.com/)
 - [Documentation](https://developers.notion.com/reference/intro)
 - [Getting started](https://developers.notion.com/docs/create-a-notion-integration)
+- [API reference](https://developers.notion.com/llms.txt)
 - [Pricing](https://www.notion.com/pricing)
 - [Support](https://www.notion.com/help)
 - [Changelog](https://developers.notion.com/page/changelog)
 - [Blog](https://www.notion.com/blog)
 - [Security](https://www.notion.com/security)
+- [Compliance](https://trust.notion.com/)
 - [Terms of service](https://www.notion.so/Developer-Terms-ba4131408d0844e08330da2cbb225c20)
 - [Privacy policy](https://privacycenter.notion.so/policies)
 - [Status](https://status.notion.so/)
 
 ## API Evangelist rating
 
-**Kin Score 61.5** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 66.1** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.7 |
-| Contract quality | 74.7 |
+| Contract quality | 78.3 |
 | Contract governance | 18.2 |
-| Operational transparency | 63.2 |
+| Operational transparency | 57.1 |
 | Developer ergonomics | 75.0 |
-| Access clarity | 47.4 |
+| Access clarity | 72.3 |
 
-**Agent readiness 54.9** — agent-ready (gated down from agent-native)
+**Agent readiness 60.3** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -260,10 +282,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | verified |
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
-| Error Semantics | documented (partial credit) |
-| OpenAPI Examples | documented (partial credit) |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | verified |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -275,6 +297,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | paginated |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 35.3** — Horizontal (data, software, accessibility, platform)
 
