@@ -143,24 +143,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Notion Agentic Access](https://apis.io/agentic-access/notion/notion-agentic-access/)
 
-#### JSON Schema (14)
+#### JSON Schema (42)
 
 The data models the API reads and writes.
 
 - [Notion Block](https://apis.io/schemas/notion/notion-block/)
 - [Comment](https://apis.io/schemas/notion/notion-comment/)
+- [createViewRequest](https://apis.io/schemas/notion/notion-create-view-request/)
+- [customBlockDefinitionObjectResponse](https://apis.io/schemas/notion/notion-custom-block-definition-object-response/)
+- [customEmojiResponse](https://apis.io/schemas/notion/notion-custom-emoji-response/)
+- [dataSourceObjectResponse](https://apis.io/schemas/notion/notion-data-source-object-response/)
+- [dataSourceViewObjectResponse](https://apis.io/schemas/notion/notion-data-source-view-object-response/)
 - [Notion Database](https://apis.io/schemas/notion/notion-database/)
 - [Emoji](https://apis.io/schemas/notion/notion-emoji/)
+- [emptyObject](https://apis.io/schemas/notion/notion-empty-object/)
 - [Error](https://apis.io/schemas/notion/notion-error/)
 - [ExternalFile](https://apis.io/schemas/notion/notion-externalfile/)
 - [File](https://apis.io/schemas/notion/notion-file/)
+- [fileUploadObjectResponse](https://apis.io/schemas/notion/notion-file-upload-object-response/)
+- [idRequest](https://apis.io/schemas/notion/notion-id-request/)
+- [idResponse](https://apis.io/schemas/notion/notion-id-response/)
+- [meetingNotesPropertyFilter](https://apis.io/schemas/notion/notion-meeting-notes-property-filter/)
 - [Notion Page](https://apis.io/schemas/notion/notion-page/)
+- [pageIconResponse](https://apis.io/schemas/notion/notion-page-icon-response/)
+- [Page Or Data Source](https://apis.io/schemas/notion/notion-page-or-data-source-list-response/)
 - [PaginatedList](https://apis.io/schemas/notion/notion-paginatedlist/)
 - [Parent](https://apis.io/schemas/notion/notion-parent/)
-- [PartialUser](https://apis.io/schemas/notion/notion-partialuser/)
-- [PropertySchema](https://apis.io/schemas/notion/notion-propertyschema/)
-- [RichText](https://apis.io/schemas/notion/notion-richtext/)
-- [User](https://apis.io/schemas/notion/notion-user/)
+- [partialDataSourceObjectResponse](https://apis.io/schemas/notion/notion-partial-data-source-object-response/)
+- [partialDataSourceViewObjectResponse](https://apis.io/schemas/notion/notion-partial-data-source-view-object-response/)
+- [partialUserObjectResponse](https://apis.io/schemas/notion/notion-partial-user-object-response/)
+- …and 17 more published on APIs.io
 
 #### JSON Structure (1)
 
